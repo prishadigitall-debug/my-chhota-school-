@@ -1,0 +1,6 @@
+{
+  "name": "My Chhota School – Kharabwadi, Chakan",
+  "description": "Caring early childhood education in Kharabwadi, Chakan near Sara Sanskruti. Playgroup, Nursery, and Kindergarten admissions with activity-led learning and personal attention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
