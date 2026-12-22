@@ -4,6 +4,7 @@ import { HeroSection } from './components/HeroSection';
 import { ProgramsSection } from './components/ProgramsSection';
 import { CampusGallerySection } from './components/CampusGallerySection';
 import { WhyUsSection } from './components/WhyUsSection';
+import { PrincipalSection } from './components/PrincipalSection';
 import { EnquirySection } from './components/EnquirySection';
 import { Footer } from './components/Footer';
 import type { ProgramName } from './siteConfig';
@@ -35,6 +36,7 @@ export default function App() {
         <ProgramsSection onSelectProgram={handleSelectProgramFromCard} />
         <CampusGallerySection />
         <WhyUsSection />
+        <PrincipalSection />
         <EnquirySection
           selectedProgram={selectedProgram}
           onProgramChange={setSelectedProgram}

@@ -20,8 +20,8 @@ export interface GalleryItem {
 export const SCHOOL_CONFIG = {
   name: 'My Chhota School',
   shortLocation: 'Kharabwadi, Chakan',
-  landmark: 'near Sara Sanskruti',
-  addressLine: 'near Sara Sanskruti, Kharabwadi, Chakan, Maharashtra',
+  landmark: 'Near Sara Sanskruti',
+  addressLine: 'Near Sara Sanskruti, Kharabwadi, Chakan, Pune, Maharashtra – 410501',
   phoneDisplay: '+91 99601 64601',
   phoneHref: 'tel:+919960164601',
   whatsappNumber: '919960164601',
@@ -29,9 +29,9 @@ export const SCHOOL_CONFIG = {
     'https://wa.me/919960164601?text=Hello%20My%20Chhota%20School%2C%20I%20would%20like%20admission%20details%20for%20Kharabwadi%2C%20Chakan.',
   visitHours: 'Mon – Sat · 9:30 AM – 1:00 PM',
   mapEmbedUrl:
-    'https://www.google.com/maps?q=Sara+Sanskruti+Kharabwadi+Chakan+Maharashtra&output=embed',
+    'https://www.google.com/maps?q=Sara+Sanskruti+Kharabwadi+Chakan+Pune+Maharashtra+410501&output=embed',
   mapDirectionsUrl:
-    'https://www.google.com/maps/search/?api=1&query=Sara+Sanskruti+Kharabwadi+Chakan+Maharashtra',
+    'https://www.google.com/maps/search/?api=1&query=Sara+Sanskruti+Kharabwadi+Chakan+Pune+Maharashtra+410501',
 
   // Optional: Paste a Google Apps Script / Form webhook URL to log enquiries automatically.
   // Leave empty to use instant WhatsApp enquiry handoff only.
@@ -40,6 +40,21 @@ export const SCHOOL_CONFIG = {
   // Optional: Paste an Instagram Reel or YouTube embed URL (e.g. https://www.youtube.com/embed/VIDEO_ID)
   campusReelEmbedUrl: '',
 
+  // Principal & Leadership details
+  principal: {
+    photoUrl: '/principal.jpg',
+    name: 'Manisha Yadav',
+    designation: 'Principal',
+    // Optional: Add Manisha Yadav's approved short welcome message here when finalized.
+    welcomeMessage: '',
+    values: [
+      'Play, Learn, Grow',
+      'Safe & Caring Environment',
+      'Holistic Development',
+      'Bright Future',
+    ],
+  },
+
   socials: {
     instagram: 'https://www.instagram.com/mychhotaschoolchakan/',
     facebook: '', // Replace with Facebook Page URL when live
@@ -47,7 +62,7 @@ export const SCHOOL_CONFIG = {
   },
 
   assets: {
-    logoSlotPath: './assets/logo.png',
+    logoSlotPath: '/logo.png',
     heroSlotPath: './assets/campus-hero.jpg',
     heroImage: '/src/assets/images/campus_hero_1797937468254.jpg',
   },
